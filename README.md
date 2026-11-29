@@ -14,3 +14,5 @@
 | P6 | Recursive toolkit | [set2/p6](set2/p6/) | `python set2/p6/p6_recursion.py` |
 | P7 | Student classes | [set2/p7](set2/p7/) | `python set2/p7/p7_classes.py` |
 | P8 | Inheritance and polymorphism | [set2/p8](set2/p8/) | `python set2/p8/p8_inheritance.py` |
+
+Set 1 - Python exercises (p1 to p4)
